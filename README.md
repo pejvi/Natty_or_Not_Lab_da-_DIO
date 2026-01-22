@@ -27,8 +27,9 @@ Este projeto mostra que a IA não substitui totalmente o humano, mas amplifica a
 ________________________________________
 ## 🎥 Vídeo do Projeto
 
-[▶️ Assista ao vídeo](Capybaras.mp4)
+[[▶️ Assista ao vídeo](Capybaras.mp4](https://github.com/user-attachments/assets/7359f177-71a8-4b7a-a953-c869bd93bfb7))
 
 📢 Compartilhado nas redes sociais com a hashtag:
 #LabDIONattyOrNot
+
 
